@@ -1,3 +1,0 @@
-# Main Characters
-
-# Side Characters
